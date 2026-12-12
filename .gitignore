@@ -1,3 +1,6 @@
 sellerist-panel.tar.gz
 release/panel-image.tar
 .DS_Store
+__pycache__/
+*.pyc
+.release-tmp/
